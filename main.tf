@@ -7,5 +7,6 @@ resource "aws_s3_bucket" "website" {
 
   tags = {
     Name = "LinkShort Website Bucket"
+    Project = "LinkShort"
   }
 }
